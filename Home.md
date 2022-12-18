@@ -1,5 +1,5 @@
 
-- 会員登録API
+- [doing] 会員登録API
 - [done] 会員取得API
 - 会員編集API
 
@@ -8,7 +8,7 @@
 - [done]酒情報一覧取得API
 
 - [done] 酒情報取得API
-- [doing] 酒情報登録API
+- 酒情報登録API
 - 酒情報変種API
 - 画像再登録API
 
