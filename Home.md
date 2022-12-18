@@ -8,7 +8,7 @@
 - [done]酒情報一覧取得API
 
 - [done] 酒情報取得API
-- 酒情報登録API
+- [doing] 酒情報登録API
 - 酒情報変種API
 - 画像再登録API
 
